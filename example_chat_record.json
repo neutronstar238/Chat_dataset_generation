@@ -1,0 +1,38 @@
+{
+  "session": {
+    "conversationId": "conversation_example_001",
+    "displayName": "示例联系人"
+  },
+  "messages": [
+    {
+      "localId": 1,
+      "createTime": 1710000000,
+      "formattedTime": "2024-03-09 16:00:00",
+      "type": "text",
+      "localType": 1,
+      "content": "周末有空吗？",
+      "isSend": 0,
+      "senderDisplayName": "示例联系人"
+    },
+    {
+      "localId": 2,
+      "createTime": 1710000060,
+      "formattedTime": "2024-03-09 16:01:00",
+      "type": "text",
+      "localType": 1,
+      "content": "有空，可以一起去学习。",
+      "isSend": 1,
+      "senderDisplayName": "我"
+    },
+    {
+      "localId": 3,
+      "createTime": 1710000120,
+      "formattedTime": "2024-03-09 16:02:00",
+      "type": "text",
+      "localType": 1,
+      "content": "那下午三点见。",
+      "isSend": 0,
+      "senderDisplayName": "示例联系人"
+    }
+  ]
+}

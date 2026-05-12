@@ -1,0 +1,21 @@
+# Environments
+.env
+.env.*
+!.env.example
+venv/
+env/
+.venv/
+
+# Cache and mirrors
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.coverage
+
+# Data directories (contain personal chat data)
+Char_log/
+
+# Generated datasets (may contain personal info)
+training_dataset*.json
+tarin_data.json
