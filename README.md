@@ -410,14 +410,7 @@ These are the areas most likely to help new users trust and reuse the project.
 
 ## License
 
-Add a `LICENSE` file before making a formal release or submitting the repository for open-source programs.
-
-Recommended options:
-
-- **MIT License** for a simple permissive license.
-- **Apache-2.0 License** if explicit patent grants are important.
-
-After choosing a license, update this section to match the actual license used by the repository.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 ---
 
